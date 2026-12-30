@@ -40,3 +40,10 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Tom thinks waiting until 2027-01-06 is too long: today's 3 runs (about 150 ml) only dampened a large pot. He leans toward watering again on Friday 2027-01-01, but it is not decided yet.
 - Next morning check (Thu 12-31): look at the soil, send Tom what you see with a push notification, ask for a finger test (about 2 cm), and decide with him whether and when to water. Write the answer here.
 - If he agrees to Friday: one run only, unless the soil is wet. This is an agreed exception to the three-runs-in-seven-days cap.
+
+## 2026-12-30 18:51 (evening check)
+- Saw: camera worked. Leaves upright and green, no visible damage (purple tint is the grow light). Soil dark and looks moist (camera only). Tank has plenty of water, its surface below the soil. Tube runs from the tank round the front of the pot to the stones. Saucer contents not visible.
+- Read: grow light on, pump plug off, schedule 08:00 to 22:00, light and pump cutoff automations on, water script last ran 15:10, speaker off.
+- Changed since the morning task test (about 15:38): nothing visible.
+- Did: no watering (3 runs today, soil looks moist). No light, schedule, speaker or journal changes.
+- No message to Tom: nothing new, and the Thursday morning check already plans to ask for the finger test (see the 15:50 note).
