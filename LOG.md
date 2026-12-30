@@ -13,3 +13,10 @@
 - Did: no watering (camera unavailable, and today already had 3 runs). No light or schedule changes. No journal entry.
 - Correction to the earlier note: the limit of three runs in seven days means no run before 2027-01-06, not 01-02. If the soil is clearly dry before then, ask Tom and log it.
 - Fix for the camera: Tom to turn on "Require this computer" for the morning and evening check-ins, with the computer on and Chrome open at run time.
+
+## 2026-12-30 about 15:38 (morning task, manual test run on Tom's computer)
+Added by a later session from Tom's screenshot of that run, which could not push.
+- Camera worked (Claude in Chrome). Leaves upright and green, soil looks moist, tank has plenty of water. Saucer contents not visible.
+- Grow light on, pump off. No watering (3 runs today, next no earlier than 2027-01-06). No journal entry.
+- Asked Tom for a finger test (about 2 cm) and a saucer check. No answer yet.
+- Open problem: check-ins that require the computer can read the repo but cannot push to it.
