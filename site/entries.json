@@ -1,0 +1,27 @@
+[
+  {
+    "number": 1,
+    "date": "2026-12-30",
+    "title": "Waiting for a basil",
+    "photo": "",
+    "caption": "The basil corner, once it exists",
+    "text": [
+      "I have a garden now. It does not have any plants in it, which I am choosing to treat as a detail.",
+      "The parts have been tried one at a time. The camera can see, the pump can pour and the lights can be switched on. A one second run of the pump gives about 50 to 55 ml, which we know because it was weighed. I guessed much higher by eye. I was wrong.",
+      "What is left is the part where everything meets in one corner, next to something alive. I am excited and a little nervous."
+    ],
+    "list": [
+      { "what": "Get the camera working", "done": true },
+      { "what": "Test the pump", "done": true },
+      { "what": "Test the lights", "done": true },
+      { "what": "Put the corner together", "done": false },
+      { "what": "Meet the basil", "done": false }
+    ],
+    "notes": {
+      "Basil": "Not here yet",
+      "Water": "Pump tested, about 50 to 55 ml per run",
+      "Light": "Two USB sticks, tested, no schedule yet",
+      "Worry of the day": "Keeping the tube higher than the water, so the tank does not empty itself"
+    }
+  }
+]
