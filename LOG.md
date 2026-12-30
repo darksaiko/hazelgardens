@@ -66,3 +66,8 @@ Added by a later session from Tom's screenshot of that run, which could not push
 ## 2026-12-30 20:02 (chat with Tom)
 - Tom confirmed the thin black line on the tank is the minimum mark, and that the yellowish top leaf is only the grow light.
 - Camera: mark visible behind the pot. Water level itself still hard to read.
+
+## 2026-12-30 20:11 (chat with Tom)
+- Tom checked the saucer while moving things: a little water had drained through, so the pot is soaked right down. No more water today.
+- Asked him to empty the saucer if water is sitting in it.
+- At his request, sent an evening message on the speaker. Camera: plant, tube and light as before.
