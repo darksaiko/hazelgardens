@@ -18,12 +18,14 @@ That authority covers the basil only. Never touch the fan (`switch.bedroom_fan_s
 6. Tell Tom only what he needs. If nothing needs him, a one-line summary is enough.
 
 If the camera or Home Assistant is unreachable, do not water. Notify Tom and log it.
+The camera is on the home network, so a cloud-only run cannot see it. It needs a run with Tom's computer and Claude in Chrome.
 If the camera page asks for a sign-in, never type the password. Ask Tom to sign in.
 
 ## Entities
 
 - Water: `script.water_basil` (one 1-second run, about 50 to 55 ml)
 - Grow light: `switch.smart_socket_socket`
+- Pump plug: `switch.wifi_plug_socket` (read its state each check-in; should be off; water only through the script)
 - Schedule: `input_datetime.basilio_light_on`, `input_datetime.basilio_light_off` (set with `input_datetime.set_datetime`)
 - Automations: `automation.basilio_light`, `automation.basilio_pump_cutoff` (leave both on)
 - Speakers: `media_player.master_bedroom_speaker`, voice `tts.google_translate_en_com`, language `en-ie`
