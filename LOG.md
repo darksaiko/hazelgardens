@@ -53,3 +53,7 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Did: one more run with Tom's agreement, so today is 4 runs, about 200 ml. This counts as today's session.
 - Saw right after: camera worked, pump off again, leaves upright, tube in place, water in the tank. Saucer contents not visible.
 - This replaces the earlier "not before 2027-01-06" and "one run on Friday" notes. Next: Thursday morning, ask Tom for a finger test (about 2 cm) and a look at the saucer, and water only if it is dry.
+
+## 2026-12-30 19:24 (chat with Tom)
+- Tom filled the tank and said he left a minimum mark for the water level. Tank is about 1 to 1.5 l.
+- Camera: tank looks full, but the mark could not be made out in this view. Asked Tom where it is.
