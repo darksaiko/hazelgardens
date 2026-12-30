@@ -35,3 +35,8 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Camera: worked. Two fetches a few seconds apart returned different image data, so the feed is live.
 - Saw: leaves upright and green, soil dark and looks moist (camera only), water in the tank, tube end by the stones. Saucer contents not visible. Grow light lit.
 - No journal entry. No scheduled task edited.
+
+## 2026-12-30 15:50 (note from a chat with Tom)
+- Tom thinks waiting until 2027-01-06 is too long: today's 3 runs (about 150 ml) only dampened a large pot. He leans toward watering again on Friday 2027-01-01, but it is not decided yet.
+- Next morning check (Thu 12-31): look at the soil, send Tom what you see with a push notification, ask for a finger test (about 2 cm), and decide with him whether and when to water. Write the answer here.
+- If he agrees to Friday: one run only, unless the soil is wet. This is an agreed exception to the three-runs-in-seven-days cap.
