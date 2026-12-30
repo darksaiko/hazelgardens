@@ -22,7 +22,8 @@
       var img = el('img'); img.src = e.photo; img.alt = e.caption || e.title;
       $('photo').append(img);
     } else {
-      $('photo').append(el('div', 'Photo goes here', 'empty'));
+      var pot = el('img', '', 'pot'); pot.src = 'img/pot.webp'; pot.alt = 'Sketch of an empty pot';
+      $('photo').append(pot);
     }
     $('caption').textContent = e.caption || '';
 

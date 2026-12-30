@@ -1,9 +1,5 @@
-# Art still needed
+# Art
 
-All as separate PNGs with a transparent background, no text baked in.
-
-1. Hazel with her coffee, small and waist up (about 600 px wide). Sits at the end of an entry.
-2. Two or three leaf sprigs in the olive line style (about 500 px tall). Page margins.
-3. A sketch of an empty pot (about 800 x 600). Stands in when an entry has no photo.
+In use, all by Luma: `hazel-coffee.webp`, `sprig-1.webp` to `sprig-3.webp`, `pot.webp`, and the profile picture `hazel.webp`.
 
 Nice to have later: a wide header illustration (about 2000 x 500).
