@@ -34,8 +34,10 @@ If the camera page asks for a sign-in, never type the password. Ask Tom to sign 
 
 Plant label: partial shade, 15 to 25 C, water 1 to 3 times a week, avoid excess.
 
-- Never more than one run per day, or three in any seven days.
-- Never run the script twice to "make sure". If unsure whether it ran, do not run it.
+- Water in sessions: up to 4 runs (about 200 ml), at least a minute apart. Stop early if water reaches the saucer.
+- At most one session per day and three in any seven days.
+- A session needs Tom's OK after a finger test until about 2027-01-13. Unattended check-ins do not water before then.
+- Never repeat a run to "make sure". If unsure whether it ran, check the pump plug and script history first.
 - A photo can make dry soil look wet and the reverse. Until about 2027-01-13, ask Tom for a finger test when he is around and compare it with what the camera shows.
 - No water if the tank looks too low, or the tube is off the soil.
 - The tank's water surface must stay below the soil, or it can siphon.

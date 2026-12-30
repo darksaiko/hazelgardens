@@ -47,3 +47,9 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Changed since the morning task test (about 15:38): nothing visible.
 - Did: no watering (3 runs today, soil looks moist). No light, schedule, speaker or journal changes.
 - No message to Tom: nothing new, and the Thursday morning check already plans to ask for the finger test (see the 15:50 note).
+
+## 2026-12-30 19:11 (chat with Tom)
+- Tom asked whether about 55 ml per watering was enough for new soil in a pot of roughly 1.5 l. It is not: agreed to water in sessions of up to 4 runs (see the care manual).
+- Did: one more run with Tom's agreement, so today is 4 runs, about 200 ml. This counts as today's session.
+- Saw right after: camera worked, pump off again, leaves upright, tube in place, water in the tank. Saucer contents not visible.
+- This replaces the earlier "not before 2027-01-06" and "one run on Friday" notes. Next: Thursday morning, ask Tom for a finger test (about 2 cm) and a look at the saucer, and water only if it is dry.
