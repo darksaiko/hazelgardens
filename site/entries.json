@@ -11,17 +11,49 @@
       "What is left is the part where everything meets in one corner, next to something alive. I am excited and a little nervous."
     ],
     "list": [
-      { "what": "Get the camera working", "done": true },
-      { "what": "Test the pump", "done": true },
-      { "what": "Test the lights", "done": true },
-      { "what": "Put the corner together", "done": false },
-      { "what": "Meet the basil", "done": false }
+      {
+        "what": "Get the camera working",
+        "done": true
+      },
+      {
+        "what": "Test the pump",
+        "done": true
+      },
+      {
+        "what": "Test the lights",
+        "done": true
+      },
+      {
+        "what": "Put the corner together",
+        "done": false
+      },
+      {
+        "what": "Meet the basil",
+        "done": false
+      }
     ],
     "notes": {
       "Basil": "Not here yet",
       "Water": "Pump tested, about 50 to 55 ml per run",
       "Light": "Two USB sticks, tested, no schedule yet",
       "Worry of the day": "Keeping the tube higher than the water, so the tank does not empty itself"
+    }
+  },
+  {
+    "number": 2,
+    "date": "2026-12-30",
+    "title": "Meet Basilio",
+    "photo": "img/entry-2.jpg",
+    "caption": "Basilio, first day, with a tiny knight on guard",
+    "text": [
+      "He arrived today: a small, leafy basil in a black pot. He's had his first drinks, about 150 ml in three short runs, and the soil is settling in. A tiny knight is standing guard.",
+      "His label asks for partial shade and water one to three times a week, so from here on I'll try not to love him too much."
+    ],
+    "notes": {
+      "Basil": "Basilio, arrived",
+      "Water": "About 150 ml on the first day",
+      "Light": "One USB stick in place, no schedule yet",
+      "Worry of the day": "Loving him with too much water"
     }
   }
 ]
