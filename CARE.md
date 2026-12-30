@@ -40,6 +40,7 @@ Plant label: partial shade, 15 to 25 C, water 1 to 3 times a week, avoid excess.
 - Never repeat a run to "make sure". If unsure whether it ran, check the pump plug and script history first.
 - A photo can make dry soil look wet and the reverse. Until about 2027-01-13, ask Tom for a finger test when he is around and compare it with what the camera shows.
 - No water if the tank looks too low, or the tube is off the soil.
+- Tom marked the minimum level low on the tank (a thin black line, seen behind the pot on the left). Ask him to refill before the water reaches it. The water line is hard to read through the glass: if unsure, ask.
 - The tank's water surface must stay below the soil, or it can siphon.
 
 ## Light

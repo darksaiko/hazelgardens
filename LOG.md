@@ -62,3 +62,7 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Tom rearranged: pot now in front, tank behind it on the left, pebbles added around the knight. Tube enters the pot over the stones.
 - Tank is mostly hidden by the pot, so its level is hard to read. A thin dark line low on the tank may be Tom's minimum mark: not confirmed.
 - One small leaf at the top looks yellowish under the grow light. Watch it in daylight before drawing conclusions.
+
+## 2026-12-30 20:02 (chat with Tom)
+- Tom confirmed the thin black line on the tank is the minimum mark, and that the yellowish top leaf is only the grow light.
+- Camera: mark visible behind the pot. Water level itself still hard to read.
