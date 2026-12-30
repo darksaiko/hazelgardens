@@ -29,3 +29,9 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Did: no watering (3 runs today, next no earlier than 2027-01-06). No light, schedule or journal changes. No speaker.
 - No new message to Tom: the finger test and saucer check asked for earlier today are still open.
 - Care manual: noted how to read the entities the overview list leaves out.
+
+## 2026-12-30 15:47 new evening task test
+- Test run Tom asked for: no watering, no Home Assistant changes.
+- Camera: worked. Two fetches a few seconds apart returned different image data, so the feed is live.
+- Saw: leaves upright and green, soil dark and looks moist (camera only), water in the tank, tube end by the stones. Saucer contents not visible. Grow light lit.
+- No journal entry. No scheduled task edited.
