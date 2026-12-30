@@ -21,3 +21,11 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Asked Tom for a finger test (about 2 cm) and a saucer check. No answer yet.
 - Open problem: check-ins that require the computer can read the repo but cannot push to it.
 - Extra detail from the same run: speaker off; water script last ran 15:10; tube runs from the tank to the pot, its outlet by the stones partly hidden. Added through GitHub's web editor in Tom's Chrome, which is signed in.
+
+## 2026-12-30 15:47 (evening check)
+- Run time was mid-afternoon, only minutes after the last check.
+- Saw: camera worked. Leaves upright and green, no visible damage. Soil dark and looks moist (camera only). Tank has water, its surface below the soil. Tube end lies by the stones, on the pot side. Saucer contents not visible.
+- Read: grow light on, pump plug off, schedule 08:00 to 22:00, light and pump cutoff automations on, water script last ran 15:10, speaker off.
+- Did: no watering (3 runs today, next no earlier than 2027-01-06). No light, schedule or journal changes. No speaker.
+- No new message to Tom: the finger test and saucer check asked for earlier today are still open.
+- Care manual: noted how to read the entities the overview list leaves out.

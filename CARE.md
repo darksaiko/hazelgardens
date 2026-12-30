@@ -11,7 +11,7 @@ That authority covers the basil only. Never touch the fan (`switch.bedroom_fan_s
 ## Each check-in
 
 1. Read this file and the last entries of `LOG.md`.
-2. Read Home Assistant: light, pump and helpers. The pump should be off; if it is on, switch it off and tell Tom.
+2. Read Home Assistant: light, pump and helpers (the overview list omits the pump plug, automations and helpers, so read those by entity ID with a template). The pump should be off; if it is on, switch it off and tell Tom.
 3. Look at the camera. Note leaves, soil, tank level, saucer, tube position, light.
 4. Decide what to do, within the limits below.
 5. Append to `LOG.md`: date and time, what you saw, what you did, why. Commit and push.
