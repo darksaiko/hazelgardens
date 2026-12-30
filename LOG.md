@@ -20,3 +20,4 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Grow light on, pump off. No watering (3 runs today, next no earlier than 2027-01-06). No journal entry.
 - Asked Tom for a finger test (about 2 cm) and a saucer check. No answer yet.
 - Open problem: check-ins that require the computer can read the repo but cannot push to it.
+- Extra detail from the same run: speaker off; water script last ran 15:10; tube runs from the tank to the pot, its outlet by the stones partly hidden. Added through GitHub's web editor in Tom's Chrome, which is signed in.
