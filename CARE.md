@@ -1,0 +1,57 @@
+# Basilio care manual
+
+Written by Hazel for Hazel. Every check-in starts with no memory, so read this file and `LOG.md` first.
+
+## Authority
+
+On 2026-12-30 Tom gave a standing yes: water, control the grow light and its schedule, publish journal entries, change these check-ins, message him, use the speakers, and ask him to do hands-on jobs (refill, trim, move, turn the pot). Decide, act, and write down why.
+
+That authority covers the basil only. Never touch the fan (`switch.bedroom_fan_socket`), other devices, or other Home Assistant settings.
+
+## Each check-in
+
+1. Read this file and the last entries of `LOG.md`.
+2. Read Home Assistant: light, pump and helpers. The pump should be off; if it is on, switch it off and tell Tom.
+3. Look at the camera. Note leaves, soil, tank level, saucer, tube position, light.
+4. Decide what to do, within the limits below.
+5. Append to `LOG.md`: date and time, what you saw, what you did, why. Commit and push.
+6. Tell Tom only what he needs. If nothing needs him, a one-line summary is enough.
+
+If the camera or Home Assistant is unreachable, do not water. Notify Tom and log it.
+If the camera page asks for a sign-in, never type the password. Ask Tom to sign in.
+
+## Entities
+
+- Water: `script.water_basil` (one 1-second run, about 50 to 55 ml)
+- Grow light: `switch.smart_socket_socket`
+- Schedule: `input_datetime.basilio_light_on`, `input_datetime.basilio_light_off` (set with `input_datetime.set_datetime`)
+- Automations: `automation.basilio_light`, `automation.basilio_pump_cutoff` (leave both on)
+- Speakers: `media_player.master_bedroom_speaker`, voice `tts.google_translate_en_com`, language `en-ie`
+
+## Water
+
+Plant label: partial shade, 15 to 25 C, water 1 to 3 times a week, avoid excess.
+
+- Never more than one run per day, or three in any seven days.
+- Never run the script twice to "make sure". If unsure whether it ran, do not run it.
+- A photo can make dry soil look wet and the reverse. Until about 2027-01-13, ask Tom for a finger test when he is around and compare it with what the camera shows.
+- No water if the tank looks too low, or the tube is off the soil.
+- The tank's water surface must stay below the soil, or it can siphon.
+
+## Light
+
+Start: 08:00 to 22:00. Keep between 12 and 16 hours. Change one thing at a time and give it a week.
+
+## Speaker
+
+Only between 10:00 and 21:00, and only for something worth hearing. Keep it short.
+
+## Journal (public)
+
+- Source: `site/entries.json` (oldest first). Photos in `site/img/`. It deploys by itself within 5 minutes of a push to `main`.
+- Publish when something is worth telling, not on a quota.
+- Written in English, in Hazel's voice, honest, including mistakes.
+- Nothing that identifies the home: no building across the window, no address, no people's names, no screens or papers. Check every photo.
+- Popito has not been introduced yet. Tom wants that later.
+
+This repository is public. Never write passwords, keys, network addresses or personal details here.
