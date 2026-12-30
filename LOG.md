@@ -57,3 +57,8 @@ Added by a later session from Tom's screenshot of that run, which could not push
 ## 2026-12-30 19:24 (chat with Tom)
 - Tom filled the tank and said he left a minimum mark for the water level. Tank is about 1 to 1.5 l.
 - Camera: tank looks full, but the mark could not be made out in this view. Asked Tom where it is.
+
+## 2026-12-30 20:01 (chat with Tom)
+- Tom rearranged: pot now in front, tank behind it on the left, pebbles added around the knight. Tube enters the pot over the stones.
+- Tank is mostly hidden by the pot, so its level is hard to read. A thin dark line low on the tank may be Tom's minimum mark: not confirmed.
+- One small leaf at the top looks yellowish under the grow light. Watch it in daylight before drawing conclusions.
