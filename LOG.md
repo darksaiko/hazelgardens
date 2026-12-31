@@ -123,3 +123,12 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Changed since this morning: nothing visible on the plant; the grow light is confirmed on.
 - Did: no watering (watered yesterday, finger test still open, Home Assistant not yet a full day stable). No light, schedule, speaker or journal changes.
 - Sent Tom a push: looks good, finger test (about 2 cm) when convenient, no rush.
+
+## 2026-12-31 about 18:55 to 19:00 (chat with Tom, watering)
+- Tom did the finger test: the soil feels dry. The camera had suggested moist, so the camera was wrong.
+- First run (18:56): no water came through. The clip holding the tube was too tight. Tom stopped me and removed the clip.
+- Two more runs (18:57 and 18:59) after that: Tom saw water arrive. About 100 ml in total. Pump plug off after each run.
+- This is today's session, and the second in seven days. At most one more before 2027-01-06.
+- Camera: tube still in place over the stones without the clip, tank well above the mark. Saucer contents not visible.
+- Tom was in the living room and invited me to use the speaker: sent a short message on the master bedroom speaker asking him to check the saucer.
+- Next check: confirm the tube has not shifted without the clip.
