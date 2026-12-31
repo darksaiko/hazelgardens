@@ -108,3 +108,9 @@ Added by a later session from Tom's screenshot of that run, which could not push
 ## 2026-12-31 12:28 (chat with Tom)
 - Tom sent the virtual machine console: a time sync service hit its 3 minute watchdog and the journal service was terminated, about 2.7 hours after the reset. Same starvation, so it is still happening.
 - Home Assistant answered when checked. The Alpacasoft connector failed from this session (503).
+
+## 2026-12-31 12:45 (chat with Tom, fix applied)
+- Tom turned off Memory integrity, set the hypervisor not to launch, and turned off virtualization-based security, then restarted.
+- The virtual machine log now shows it using the processor's virtualization directly (before: the slow fallback mode). It started by itself after login, without a window, from a new scheduled task.
+- Home Assistant connector answered at 12:44: grow light on, pump plug off, light and cutoff automations on, speaker off, water last run 2026-12-30 19:11.
+- Next checks: see whether Home Assistant stays up overnight. Drop the watering caution in the care manual after a full day without a freeze.

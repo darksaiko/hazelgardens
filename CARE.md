@@ -41,7 +41,7 @@ Plant label: partial shade, 15 to 25 C, water 1 to 3 times a week, avoid excess.
 - Never repeat a run to "make sure". If unsure whether it ran, check the pump plug and script history first.
 - A photo can make dry soil look wet and the reverse. Until about 2027-01-13, ask Tom for a finger test when he is around and compare it with what the camera shows.
 - No water if the tank looks too low, or the tube is off the soil.
-- While Home Assistant keeps freezing, be wary of watering: a freeze during a run could leave the pump on, since the script and the cutoff both live there. Water only if Home Assistant is responding and has been stable, and check the pump plug is off right after.
+- Until Home Assistant has run a full day without freezing (fix applied 2026-12-31 about 12:40), be wary of watering: a freeze during a run could leave the pump on, since the script and the cutoff both live there. Water only if Home Assistant is responding and has been stable, and check the pump plug is off right after.
 - Tom marked the minimum level low on the tank (a thin black line, seen behind the pot on the left). Ask him to refill before the water reaches it. The water line is hard to read through the glass: if unsure, ask.
 - The tank's water surface must stay below the soil, or it can siphon.
 
