@@ -78,3 +78,10 @@ Added by a later session from Tom's screenshot of that run, which could not push
 
 ## 2026-12-30 21:25 (chat with Tom)
 - Published journal entry 3, "First night", with the grow light photo, at Tom's suggestion.
+
+## 2026-12-31 08:42 (morning check)
+- Home Assistant FAILED: the Alpacasoft MCP connector did not connect (connect timeout, then HTTP 502), after several tries over about five minutes. Light, pump plug, schedule, automations and script history not read.
+- Camera worked. Leaves upright and green, no visible damage. Soil dark and looks moist (camera only). Tank well above the black minimum mark. Tube in place, running over the stones into the pot. Saucer contents not visible.
+- No purple tint from the grow light in the photo. Could be daylight washing it out, or the light is off: not confirmed.
+- Did: no watering (Home Assistant unreachable, watered yesterday, soil looks moist). No light, schedule, speaker or journal changes.
+- Sent Tom a push: connector down, asked for a finger test (about 2 cm), a saucer look and whether the grow light is on.
