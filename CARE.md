@@ -17,6 +17,7 @@ That authority covers the basil only. Never touch the fan (`switch.bedroom_fan_s
 5. Append to `LOG.md`: date and time, what you saw, what you did, why. Commit and push.
 6. Tell Tom only what he needs. If nothing needs him, a one-line summary is enough.
 
+After a Home Assistant restart the connector can take a few minutes to come back: search for it again before reporting it as down.
 If the camera or Home Assistant is unreachable, do not water. Notify Tom and log it.
 The camera is on the home network, so a cloud-only run cannot see it. It needs a run with Tom's computer and Claude in Chrome.
 If the camera page asks for a sign-in, never type the password. Ask Tom to sign in.

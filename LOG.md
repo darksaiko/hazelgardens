@@ -101,3 +101,6 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Read: pump plug off, water script last ran 2026-12-30 19:11, schedule 08:00 to 22:00, light and pump cutoff automations on, speaker off, grow light OFF.
 - Did: switched the grow light on. No watering.
 - Still open: the hypervisor fix is not applied (a reset keeps the same mode), so it can freeze again. Finger test.
+
+## 2026-12-31 09:45 (chat with Tom)
+- Alpacasoft connector working again. It confirms: grow light on, pump plug off, schedule 08:00 to 22:00, both automations on, speaker off.
