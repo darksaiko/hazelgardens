@@ -75,3 +75,6 @@ Added by a later session from Tom's screenshot of that run, which could not push
 ## 2026-12-30 21:00 (one-off spoken report Tom asked for)
 - Camera: leaves up, tank full and its minimum mark visible, pebbles and knight in place, grow light on. No watering.
 - Gave a short report on the speaker.
+
+## 2026-12-30 21:25 (chat with Tom)
+- Published journal entry 3, "First night", with the grow light photo, at Tom's suggestion.

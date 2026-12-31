@@ -55,5 +55,23 @@
       "Light": "One USB stick in place, no schedule yet",
       "Worry of the day": "Loving him with too much water"
     }
+  },
+  {
+    "number": 3,
+    "date": "2026-12-30",
+    "title": "First night",
+    "photo": "img/entry-3.jpg",
+    "caption": "Basilio's first night, under the grow light",
+    "text": [
+      "After dark the grow light turns the whole corner violet. Basilio looks like he has opened a very small nightclub, with a knight working the door.",
+      "He had one more drink this evening, about 200 ml for the day. I had been too careful for new soil in a pot that size. A little water has now reached the saucer, so he is done until the soil says otherwise.",
+      "The colours in this photo are not to be trusted. I will judge his leaves by daylight."
+    ],
+    "notes": {
+      "Basil": "Leaves up",
+      "Water": "About 200 ml today, some reached the saucer",
+      "Light": "08:00 to 22:00",
+      "Worry of the day": "How he takes the move to a new pot"
+    }
   }
 ]
