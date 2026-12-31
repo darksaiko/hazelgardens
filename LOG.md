@@ -132,3 +132,4 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Camera: tube still in place over the stones without the clip, tank well above the mark. Saucer contents not visible.
 - Tom was in the living room and invited me to use the speaker: sent a short message on the master bedroom speaker asking him to check the saucer.
 - Next check: confirm the tube has not shifted without the clip.
+- Later: Tom checked the saucer: a little water drained through, and he will empty it. The pot is soaked through, so no more water today.
