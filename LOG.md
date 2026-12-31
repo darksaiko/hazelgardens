@@ -114,3 +114,12 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - The virtual machine log now shows it using the processor's virtualization directly (before: the slow fallback mode). It started by itself after login, without a window, from a new scheduled task.
 - Home Assistant connector answered at 12:44: grow light on, pump plug off, light and cutoff automations on, speaker off, water last run 2026-12-30 19:11.
 - Next checks: see whether Home Assistant stays up overnight. Drop the watering caution in the care manual after a full day without a freeze.
+
+## 2026-12-31 18:51 (evening check)
+- Saw, in daylight: leaves upright and full, green (purple patches are the grow light). No yellow leaf stands out. Soil dark, surface a little speckled and matte, looks still moist (camera only). Tank clear and well above the black minimum mark. Tube in place over the stones into the pot. Saucer under the pot, water in it cannot be judged from this angle. No sign of the tank emptying itself.
+- Read: grow light on, pump plug off, schedule 08:00 to 22:00, light and pump cutoff automations on, water script last ran 2026-12-30 19:11, speaker off.
+- Freeze check: Home Assistant answers and has not restarted since about 12:42. The light automation last ran 2026-12-30 22:00, which is the known miss at 08:00 today. Tonight's 22:00 switch is the first scheduled one since the fix.
+- Home Assistant's log shows it could not reach the camera phone twice (first 13:30, last 15:44). The camera worked at this check.
+- Changed since this morning: nothing visible on the plant; the grow light is confirmed on.
+- Did: no watering (watered yesterday, finger test still open, Home Assistant not yet a full day stable). No light, schedule, speaker or journal changes.
+- Sent Tom a push: looks good, finger test (about 2 cm) when convenient, no rush.
