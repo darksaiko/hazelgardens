@@ -90,3 +90,7 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Tom thinks Home Assistant is down again and wants to know why it keeps failing.
 - Checked: the computer and its web proxy respond, but the proxy gets no answer from Home Assistant behind it (502). The desktop Home Assistant tools failed too.
 - Cause not found yet: the virtual machine logs have not been read (auto mode blocked the folder request).
+
+## 2026-12-31 about 09:45 (chat with Tom, cause of the outages)
+- Tom allowed read-only access to the virtual machine logs and sent a screenshot of its console, full of processor stall messages.
+- Found: the virtual machine runs on top of the Windows hypervisor instead of using the processor's virtualization directly, and its clock repeatedly fell minutes behind overnight. Likely cause of the freezes (not yet proven by a fix). Changing it is Tom's call.
