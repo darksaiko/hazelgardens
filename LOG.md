@@ -94,3 +94,10 @@ Added by a later session from Tom's screenshot of that run, which could not push
 ## 2026-12-31 about 09:45 (chat with Tom, cause of the outages)
 - Tom allowed read-only access to the virtual machine logs and sent a screenshot of its console, full of processor stall messages.
 - Found: the virtual machine runs on top of the Windows hypervisor instead of using the processor's virtualization directly, and its clock repeatedly fell minutes behind overnight. Likely cause of the freezes (not yet proven by a fix). Changing it is Tom's call.
+
+## 2026-12-31 about 09:50 (chat with Tom, Home Assistant back)
+- Tom reset the virtual machine (about 09:41). Home Assistant responds again; the Alpacasoft connector still failed from this session, so states were read from the dashboard in Tom's Chrome.
+- The freeze lasted from about 02:45 to the reset. The 22:00 light-off ran; the 08:00 light-on did not.
+- Read: pump plug off, water script last ran 2026-12-30 19:11, schedule 08:00 to 22:00, light and pump cutoff automations on, speaker off, grow light OFF.
+- Did: switched the grow light on. No watering.
+- Still open: the hypervisor fix is not applied (a reset keeps the same mode), so it can freeze again. Finger test.
