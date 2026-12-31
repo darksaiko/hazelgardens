@@ -47,6 +47,8 @@ Plant label: partial shade, 15 to 25 C, water 1 to 3 times a week, avoid excess.
 - Tom marked the minimum level low on the tank (a thin black line, seen behind the pot on the left). Ask him to refill before the water reaches it. The water line is hard to read through the glass: if unsure, ask.
 - The tank's water surface must stay below the soil, or it can siphon.
 
+- Root ball (Tom, 2026-12-31): he came in a very small plastic pot, so the roots are likely high and central. Water in the saucer does not prove the root ball got wet. Aim the tube near the base of the stems (not against them) and ask for the finger test there. Revisit as the roots spread, around mid-January.
+
 ## Light
 
 Start: 08:00 to 22:00. Keep between 12 and 16 hours. Change one thing at a time and give it a week.

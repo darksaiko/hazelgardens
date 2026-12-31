@@ -133,3 +133,4 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Tom was in the living room and invited me to use the speaker: sent a short message on the master bedroom speaker asking him to check the saucer.
 - Next check: confirm the tube has not shifted without the clip.
 - Later: Tom checked the saucer: a little water drained through, and he will empty it. The pot is soaked through, so no more water today.
+- Tom pointed out that the roots are probably high and in the middle of the pot (very small original pot). The tube ends by the stones, off to one side. Suggested moving its end closer to the stems and doing finger tests there. Not confirmed moved.
