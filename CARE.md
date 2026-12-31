@@ -18,6 +18,7 @@ That authority covers the basil only. Never touch the fan (`switch.bedroom_fan_s
 6. Tell Tom only what he needs. If nothing needs him, a one-line summary is enough.
 
 After a Home Assistant restart the connector can take a few minutes to come back: search for it again before reporting it as down.
+Freeze check, each time: `automation.basilio_light` should have last triggered at the most recent 08:00 or 22:00, and the light should match the schedule. A missed switch, or an unreachable Home Assistant, means it may have frozen or restarted: tell Tom and log it.
 If the camera or Home Assistant is unreachable, do not water. Notify Tom and log it.
 The camera is on the home network, so a cloud-only run cannot see it. It needs a run with Tom's computer and Claude in Chrome.
 If the camera page asks for a sign-in, never type the password. Ask Tom to sign in.
