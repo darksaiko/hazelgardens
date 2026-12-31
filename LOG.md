@@ -71,3 +71,7 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Tom checked the saucer while moving things: a little water had drained through, so the pot is soaked right down. No more water today.
 - Asked him to empty the saucer if water is sitting in it.
 - At his request, sent an evening message on the speaker. Camera: plant, tube and light as before.
+
+## 2026-12-30 21:00 (one-off spoken report Tom asked for)
+- Camera: leaves up, tank full and its minimum mark visible, pebbles and knight in place, grow light on. No watering.
+- Gave a short report on the speaker.
