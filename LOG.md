@@ -104,3 +104,7 @@ Added by a later session from Tom's screenshot of that run, which could not push
 
 ## 2026-12-31 09:45 (chat with Tom)
 - Alpacasoft connector working again. It confirms: grow light on, pump plug off, schedule 08:00 to 22:00, both automations on, speaker off.
+
+## 2026-12-31 12:28 (chat with Tom)
+- Tom sent the virtual machine console: a time sync service hit its 3 minute watchdog and the journal service was terminated, about 2.7 hours after the reset. Same starvation, so it is still happening.
+- Home Assistant answered when checked. The Alpacasoft connector failed from this session (503).
