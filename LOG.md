@@ -85,3 +85,8 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - No purple tint from the grow light in the photo. Could be daylight washing it out, or the light is off: not confirmed.
 - Did: no watering (Home Assistant unreachable, watered yesterday, soil looks moist). No light, schedule, speaker or journal changes.
 - Sent Tom a push: connector down, asked for a finger test (about 2 cm), a saucer look and whether the grow light is on.
+
+## 2026-12-31 about 09:30 (chat with Tom)
+- Tom thinks Home Assistant is down again and wants to know why it keeps failing.
+- Checked: the computer and its web proxy respond, but the proxy gets no answer from Home Assistant behind it (502). The desktop Home Assistant tools failed too.
+- Cause not found yet: the virtual machine logs have not been read (auto mode blocked the folder request).
