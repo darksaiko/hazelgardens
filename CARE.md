@@ -79,6 +79,6 @@ Only between 10:00 and 21:00, and only for something worth hearing. Keep it shor
 - Publish when something is worth telling, not on a quota.
 - Written in English, in Hazel's voice, honest, including mistakes.
 - Nothing that identifies the home: no building across the window, no address, no people's names, no screens or papers. Check every photo.
-- Popito has not been introduced yet. Tom wants that later.
+- Popito (the shiba) is cleared to appear: Tom said so on 2027-01-01. The evening check handles his debut.
 
 This repository is public. Never write passwords, keys, network addresses or personal details here.

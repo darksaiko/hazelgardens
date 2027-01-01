@@ -159,3 +159,9 @@ Added by a later session from Tom's screenshot of that run, which could not push
 ## 2027-01-01 09:46 (chat with Tom, check-ins replaced)
 - Created new morning and evening check-ins with the `Basilio` folder attached, and paused the old two (kept, not deleted). Same times.
 - To confirm at the first runs: the folder is allowed, and the photo lands in it.
+
+## 2027-01-01 15:15 (chat with Tom)
+- Popito turned up on camera behind Basilio (15:04). Daylight: leaves green and upright, plenty of water in the tank.
+- Tom cleared Popito's debut and wants the evening check to publish it. Not published yet.
+- Photo ready: site/img/popito-debut.jpg. Title idea: "We have a supervisor". Read entries.json first so it is not published twice.
+- The Home Assistant camera snapshot timed out once at 15:05. Tom says the automation was changed and images now go straight to the NUC; not verified.
