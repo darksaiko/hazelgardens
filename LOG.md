@@ -134,3 +134,7 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Next check: confirm the tube has not shifted without the clip.
 - Later: Tom checked the saucer: a little water drained through, and he will empty it. The pot is soaked through, so no more water today.
 - Tom pointed out that the roots are probably high and in the middle of the pot (very small original pot). The tube ends by the stones, off to one side. Suggested moving its end closer to the stems and doing finger tests there. Not confirmed moved.
+
+## 2027-01-01 00:35 (chat with Tom)
+- Plan: a Basilio time-lapse saved on the NUC. Setup planned for later today: fixed phone mount, locked camera settings, daylight shots, pot not turned casually.
+- Tom thinks it would make a good post. Write it once the setup exists and the first frame is taken. No entry published yet.
