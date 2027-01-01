@@ -82,3 +82,7 @@ Only between 10:00 and 21:00, and only for something worth hearing. Keep it shor
 - Popito (the shiba) is cleared to appear: Tom said so on 2027-01-01. The evening check handles his debut.
 
 This repository is public. Never write passwords, keys, network addresses or personal details here.
+
+## Camera fallback
+
+Chrome can forget the camera sign-in after a restart, and the still-image page then fails to load. Never type the password. Instead, open the Home Assistant dashboard in Chrome, open the camera entity and wait about 15 seconds for the live view. That is good enough to look, not to save the daily photo. Tell Tom the camera page needs him to sign in again.

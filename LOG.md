@@ -165,3 +165,8 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Tom cleared Popito's debut and wants the evening check to publish it. Not published yet.
 - Photo ready: site/img/popito-debut.jpg. Title idea: "We have a supervisor". Read entries.json first so it is not published twice.
 - The Home Assistant camera snapshot timed out once at 15:05. Tom says the automation was changed and images now go straight to the NUC; not verified.
+
+## 2027-01-01 18:12 (chat with Tom, systems check after a reboot)
+- Computer rebooted; Chrome and Home Assistant came back by themselves. Light on, pump off, both automations on. Pump not tested.
+- Camera still-image page FAILED: it wants its sign-in again. Live view through Home Assistant works: plant upright and green.
+- Home Assistant logged that its database was not shut down cleanly during the reboot. Told Tom.
