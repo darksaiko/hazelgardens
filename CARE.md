@@ -6,6 +6,8 @@ Written by Hazel for Hazel. Every check-in starts with no memory, so read this f
 
 On 2026-12-30 Tom gave a standing yes: water, control the grow light and its schedule, publish journal entries, change these check-ins, message him, use the speakers, and ask him to do hands-on jobs (refill, trim, move, turn the pot). Decide, act, and write down why.
 
+Tom repeated on 2027-01-01: the plant is yours, and he wants to be asked for anything it needs (finger test, trimming, spraying, moving). Ask plainly, say why, and do not hold back so as not to bother him.
+
 That authority covers the basil only. Never touch the fan (`switch.bedroom_fan_socket`), other devices, or other Home Assistant settings.
 
 ## Each check-in
