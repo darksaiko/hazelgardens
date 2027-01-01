@@ -170,3 +170,6 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Computer rebooted; Chrome and Home Assistant came back by themselves. Light on, pump off, both automations on. Pump not tested.
 - Camera still-image page FAILED: it wants its sign-in again. Live view through Home Assistant works: plant upright and green.
 - Home Assistant logged that its database was not shut down cleanly during the reboot. Told Tom.
+
+## 2027-01-01 18:20 (chat with Tom)
+- Tom signed in to the camera page again; the still image loads in Chrome. The fallback is not needed unless it fails again.
