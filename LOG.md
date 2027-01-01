@@ -155,3 +155,7 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - First photo saved with the grow light off, full size (1080x1920). Light confirmed back on, pump off.
 - Seen in true colour: leaves green and full. One upper leaf on the right has a small pale tan patch. Watch it.
 - Still open: attaching the folders to the check-ins, so they can save the daily photo themselves.
+
+## 2027-01-01 09:46 (chat with Tom, check-ins replaced)
+- Created new morning and evening check-ins with the `Basilio` folder attached, and paused the old two (kept, not deleted). Same times.
+- To confirm at the first runs: the folder is allowed, and the photo lands in it.
