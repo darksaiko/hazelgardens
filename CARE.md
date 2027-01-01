@@ -55,6 +55,18 @@ Plant label: partial shade, 15 to 25 C, water 1 to 3 times a week, avoid excess.
 
 Start: 08:00 to 22:00. Keep between 12 and 16 hours. Change one thing at a time and give it a week.
 
+## Photo archive
+
+One daylight photo a day, taken by the morning check, kept in Home Assistant media (not in this repository).
+
+1. Switch the grow light off, wait about 5 seconds.
+2. `camera.snapshot` on the camera entity that shows this corner (`states.camera`), with filename `/media/basilio/{{ now().strftime('%Y-%m-%d_%H%M') }}.jpg`.
+3. Switch the light back on and confirm it is on. Do this even if the snapshot failed.
+
+To see them: Home Assistant, Media, My media, basilio. The test frame of 2027-01-01 00:40 is black (night) and can be ignored.
+Once a week, compare with last week's photo and log what changed. The knight is the size reference.
+If an automation takes over the daily photo, remove steps 1 to 3 here.
+
 ## Speaker
 
 Only between 10:00 and 21:00, and only for something worth hearing. Keep it short.

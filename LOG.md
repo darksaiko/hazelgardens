@@ -138,3 +138,6 @@ Added by a later session from Tom's screenshot of that run, which could not push
 ## 2027-01-01 00:35 (chat with Tom)
 - Plan: a Basilio time-lapse saved on the NUC. Setup planned for later today: fixed phone mount, locked camera settings, daylight shots, pot not turned casually.
 - Tom thinks it would make a good post. Write it once the setup exists and the first frame is taken. No entry published yet.
+
+## 2027-01-01 00:43 (chat with Tom)
+- Tom asked for the photo archive before the time-lapse. Test snapshot saved to Home Assistant media and opened from Chrome: it works (black, since it was night).
