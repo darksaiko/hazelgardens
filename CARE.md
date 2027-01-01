@@ -65,6 +65,7 @@ One daylight photo a day, taken by the morning check, kept in Home Assistant med
 
 To see them: Home Assistant, Media, My media, basilio. The test frame of 2027-01-01 00:40 is black (night) and can be ignored.
 Once a week, compare with last week's photo and log what changed. The knight is the size reference.
+If the snapshot times out, switch the light back on and try one snapshot with the light on. If that fails too, the problem is the camera connection in Home Assistant, not the light: do not keep toggling. Log it, tell Tom, and let the evening check try once if it is still daylight.
 If an automation takes over the daily photo, remove steps 1 to 3 here.
 
 ## Speaker

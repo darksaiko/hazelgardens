@@ -141,3 +141,11 @@ Added by a later session from Tom's screenshot of that run, which could not push
 
 ## 2027-01-01 00:43 (chat with Tom)
 - Tom asked for the photo archive before the time-lapse. Test snapshot saved to Home Assistant media and opened from Chrome: it works (black, since it was night).
+
+## 2027-01-01 08:42 (morning check)
+- Saw: camera worked in Chrome. Leaves upright, full and green (purple patches are the grow light), no visible damage or yellow leaf. Soil dark and looks moist (camera only, not trusted). Tank clear and well above the black minimum mark. Tube in place over the stones into the pot, still on the stone side. The removed clip lies on the table. Saucer under the pot, water in it cannot be judged.
+- Read: grow light on (switched on at 08:00 by its automation), pump plug off, schedule 08:00 to 22:00, light and pump cutoff automations on, water script last ran 2026-12-31 18:59, speaker off.
+- Freeze check: passed. The 08:00 switch-on ran, the first one since the fix. No sign of a restart since 2026-12-31 12:42.
+- Photo archive FAILED: Home Assistant's camera snapshot timed out three times (twice with the light off, once with it on), while the camera page itself loads in Chrome. Home Assistant logged a camera stream error last night at 20:40. The light was switched off twice for a few seconds and is confirmed on again.
+- Did: no watering (unattended, and the soil has no finger test today). No light schedule, speaker or journal changes.
+- Sent Tom a push: snapshot broken (reload the IP Webcam integration), finger test near the stems when convenient.
