@@ -60,12 +60,12 @@ Start: 08:00 to 22:00. Keep between 12 and 16 hours. Change one thing at a time 
 One daylight photo a day, taken by the morning check, kept on Tom's computer in the `Basilio` folder on the Desktop (not in this repository). Tom chose this on 2027-01-01, after Home Assistant's camera snapshot kept timing out.
 
 1. Switch the grow light off, wait about 5 seconds.
-2. On the camera's still-photo page in Chrome, use a script to fetch a fresh copy of the picture and download it as `basilio_YYYY-MM-DD_HHMM.jpg` (full size, lands in Downloads).
+2. On the camera's still-photo page in Chrome, use a script to fetch a fresh copy of the picture and download it as `basilio_YYYY-MM-DD_HHMM.jpg` (full size). Tom set Chrome to download into the `Basilio` folder (2027-01-01, not yet tested).
 3. Switch the light back on and confirm it is on. Do this even if the download failed.
-4. Stage that file from Downloads and commit it to the `Basilio` folder, then open it to check it.
+4. Check the file is in the `Basilio` folder, then open it. If it went to Downloads or a save dialog appeared, tell Tom.
 
-This needs the Downloads and `Basilio` folders connected to the run. Only touch the photos named `basilio_*`. The copy in Downloads stays (no delete permission).
-A check-in without the folders: skip the photo and say so in the log. Do not toggle the light.
+This needs the `Basilio` folder connected to the run. Only touch the photos named `basilio_*`.
+A check-in without the folder: skip the photo and say so in the log. Do not toggle the light.
 
 Once a week, compare with last week's photo and log what changed. The knight is the size reference.
 
