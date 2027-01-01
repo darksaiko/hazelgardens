@@ -181,3 +181,8 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Since this morning: nothing visible has changed on the plant.
 - Photo: the `Basilio` folder was NOT connected to this run, although the check-in lists it. Could not check the folder or save a photo, so the light was not touched. Today's photo was already saved at 09:39 according to this log.
 - Did: no watering (unattended; sessions need Tom's finger test until about 2027-01-13). Published journal entry 4, Popito's debut. No light or speaker changes.
+
+## 2027-01-01 19:01 (chat with Tom, photo archive moved to the repository)
+- Tom checked: the photo did not get saved to the desktop. Tonight's run never tried; whether the 09:39 file exists was not checked from here.
+- Tom suggested keeping the photos in the repository and does not mind them being public. Tested and working: first photo in `photos/`, full size, true colour. Steps are in CARE.md.
+- The grow light was switched off briefly for it and is confirmed on again. Pump off.
