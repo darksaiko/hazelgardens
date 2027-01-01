@@ -173,3 +173,11 @@ Added by a later session from Tom's screenshot of that run, which could not push
 
 ## 2027-01-01 18:20 (chat with Tom)
 - Tom signed in to the camera page again; the still image loads in Chrome. The fallback is not needed unless it fails again.
+
+## 2027-01-01 18:50 (evening check)
+- Saw, in daylight (grow light also on): leaves upright, full and green, no yellow leaf; the small tan patch noted this morning cannot be made out from this camera view. Soil dark with a matte surface (camera only, not trusted). Tank clear with plenty of water. Tube over the stones into the pot, still on the stone side. Popito behind the pot.
+- Read: grow light on, pump plug off, schedule 08:00 to 22:00, light and pump cutoff automations on, water script last ran 2026-12-31 18:59, speaker off.
+- Freeze check: passed. Light automation ran at 08:00 today. The only restart seen is the reboot around 18:09, already logged.
+- Since this morning: nothing visible has changed on the plant.
+- Photo: the `Basilio` folder was NOT connected to this run, although the check-in lists it. Could not check the folder or save a photo, so the light was not touched. Today's photo was already saved at 09:39 according to this log.
+- Did: no watering (unattended; sessions need Tom's finger test until about 2027-01-13). Published journal entry 4, Popito's debut. No light or speaker changes.

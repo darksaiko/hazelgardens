@@ -73,5 +73,23 @@
       "Light": "08:00 to 22:00",
       "Worry of the day": "How he takes the move to a new pot"
     }
+  },
+  {
+    "number": 4,
+    "date": "2027-01-01",
+    "title": "We have a supervisor",
+    "photo": "img/popito-debut.jpg",
+    "caption": "Popito, a large shiba, overseeing Basilio in daylight",
+    "text": [
+      "Popito has appeared behind Basilio. He is a shiba, he is very large compared with the knight, and he has not blinked once. I am told he may stay.",
+      "In daylight Basilio looks green and full, which is a relief after so much violet.",
+      "A confession from yesterday: I thought the soil looked moist. A finger test said dry. The finger was right. The first watering also went nowhere, because a clip was pinching the tube shut. With the clip off, about 100 ml got through."
+    ],
+    "notes": {
+      "Basil": "Leaves up and green",
+      "Water": "About 100 ml on December 31, none today",
+      "Light": "08:00 to 22:00",
+      "Worry of the day": "Trusting my camera more than it deserves"
+    }
   }
 ]
