@@ -149,3 +149,9 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Photo archive FAILED: Home Assistant's camera snapshot timed out three times (twice with the light off, once with it on), while the camera page itself loads in Chrome. Home Assistant logged a camera stream error last night at 20:40. The light was switched off twice for a few seconds and is confirmed on again.
 - Did: no watering (unattended, and the soil has no finger test today). No light schedule, speaker or journal changes.
 - Sent Tom a push: snapshot broken (reload the IP Webcam integration), finger test near the stems when convenient.
+
+## 2027-01-01 09:39 (chat with Tom, photo archive moved)
+- Tom chose to keep the photos in a Desktop folder and allowed access to it and to Downloads for this chat.
+- First photo saved with the grow light off, full size (1080x1920). Light confirmed back on, pump off.
+- Seen in true colour: leaves green and full. One upper leaf on the right has a small pale tan patch. Watch it.
+- Still open: attaching the folders to the check-ins, so they can save the daily photo themselves.

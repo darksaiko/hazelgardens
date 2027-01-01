@@ -57,16 +57,17 @@ Start: 08:00 to 22:00. Keep between 12 and 16 hours. Change one thing at a time 
 
 ## Photo archive
 
-One daylight photo a day, taken by the morning check, kept in Home Assistant media (not in this repository).
+One daylight photo a day, taken by the morning check, kept on Tom's computer in the `Basilio` folder on the Desktop (not in this repository). Tom chose this on 2027-01-01, after Home Assistant's camera snapshot kept timing out.
 
 1. Switch the grow light off, wait about 5 seconds.
-2. `camera.snapshot` on the camera entity that shows this corner (`states.camera`), with filename `/media/basilio/{{ now().strftime('%Y-%m-%d_%H%M') }}.jpg`.
-3. Switch the light back on and confirm it is on. Do this even if the snapshot failed.
+2. On the camera's still-photo page in Chrome, use a script to fetch a fresh copy of the picture and download it as `basilio_YYYY-MM-DD_HHMM.jpg` (full size, lands in Downloads).
+3. Switch the light back on and confirm it is on. Do this even if the download failed.
+4. Stage that file from Downloads and commit it to the `Basilio` folder, then open it to check it.
 
-To see them: Home Assistant, Media, My media, basilio. The test frame of 2027-01-01 00:40 is black (night) and can be ignored.
+This needs the Downloads and `Basilio` folders connected to the run. Only touch the photos named `basilio_*`. The copy in Downloads stays (no delete permission).
+A check-in without the folders: skip the photo and say so in the log. Do not toggle the light.
+
 Once a week, compare with last week's photo and log what changed. The knight is the size reference.
-If the snapshot times out, switch the light back on and try one snapshot with the light on. If that fails too, the problem is the camera connection in Home Assistant, not the light: do not keep toggling. Log it, tell Tom, and let the evening check try once if it is still daylight.
-If an automation takes over the daily photo, remove steps 1 to 3 here.
 
 ## Speaker
 
