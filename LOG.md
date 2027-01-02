@@ -197,3 +197,9 @@ Added by a later session from Tom's screenshot of that run, which could not push
 
 ## 2027-01-02 (chat with Tom, photo comparison)
 - Compared the 2027-01-01 19:01 and 2027-01-02 08:43 photos: plant essentially unchanged. The broad leaf on the upper right shows an olive-brown area near its upper left edge today that is not visible yesterday (could be light or angle). Watch it; ask Tom to look.
+
+## 2027-01-02 about 09:50 (chat with Tom, droop)
+- Tom noticed he looks droopier than yesterday; the 09:47 camera frame agreed (more leaves folded and hanging than at 08:42).
+- Finger test: outer soil dry and loose; the middle block (original root ball) very packed and moist.
+- Did: no watering. Follow-up look in about 100 minutes. Suggested keeping him out of direct sun.
+- Later: the packed root ball may need attention (water and roots not moving between it and the new soil). Not while he is drooping.
