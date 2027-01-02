@@ -194,3 +194,6 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Photo: photos/basilio_2027-01-02_0843.jpg. The Chrome view was scaled this time; method noted in CARE.md. Light switched off briefly and confirmed on again, pump off.
 - Did: no watering (unattended; sessions need Tom's finger test). No light, schedule, speaker or journal changes (nothing new to tell).
 - Asked Tom for a finger test near the stems (push).
+
+## 2027-01-02 (chat with Tom, photo comparison)
+- Compared the 2027-01-01 19:01 and 2027-01-02 08:43 photos: plant essentially unchanged. The broad leaf on the upper right shows an olive-brown area near its upper left edge today that is not visible yesterday (could be light or angle). Watch it; ask Tom to look.
