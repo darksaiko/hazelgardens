@@ -203,3 +203,7 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Finger test: outer soil dry and loose; the middle block (original root ball) very packed and moist.
 - Did: no watering. Follow-up look in about 100 minutes. Suggested keeping him out of direct sun.
 - Later: the packed root ball may need attention (water and roots not moving between it and the new soil). Not while he is drooping.
+
+## 2027-01-02 (chat with Tom, evening photo)
+- Tom asked for an evening photo too, in separate folders. Photos now live in photos/morning/ and photos/evening/; the two existing ones were moved. CARE.md updated.
+- Saucer checked by Tom: empty. They got Basilio 2 or 3 days ago, so he may still be settling into the pot.
