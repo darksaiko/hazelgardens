@@ -62,7 +62,7 @@ One daylight photo a day, taken by the morning check, committed to `photos/` in 
 1. Switch the grow light off, wait about 5 seconds.
 2. Open the camera's still-photo page in Chrome and move the pointer to the empty black area on the right (hover).
 3. With page script, set the image to `position:fixed;left:0;top:0;margin:0;max-width:none;max-height:none;width:1080px;height:1920px`.
-4. Take three screenshots with `save_to_disk`, at image `top` 0, -623px and -1245px. The files land in the run's own container. (These offsets fit a 1248x675 view; if the view differs, cover all 1920 rows with overlap.)
+4. Take three screenshots with `save_to_disk`, at image `top` 0, -623px and -1245px. The files land in the run's own container. (These offsets fit a 1248x675 view; if the view differs, cover all 1920 rows with overlap. If screenshots come back scaled down from the window (innerWidth bigger than the screenshot width), enlarge the image by that ratio so it lands 1080 screenshot pixels wide: on 2027-01-02 the window was 1920x945 and the screenshot 1568x772, so 1322.45x2351.02px, tops 0, -703, -1406, pasted at y = 0, 574, 1148.)
 5. Switch the light back on, then read its state to confirm it is on. Do this even if a step failed.
 6. Paste the top 1080 columns of each screenshot at y = 0, 623, 1245 onto a 1080x1920 image (Python, Pillow), save it in `photos/`, open it to check it, commit and push.
 

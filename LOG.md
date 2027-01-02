@@ -186,3 +186,11 @@ Added by a later session from Tom's screenshot of that run, which could not push
 - Tom checked: the photo did not get saved to the desktop. Tonight's run never tried; whether the 09:39 file exists was not checked from here.
 - Tom suggested keeping the photos in the repository and does not mind them being public. Tested and working: first photo in `photos/`, full size, true colour. Steps are in CARE.md.
 - The grow light was switched off briefly for it and is confirmed on again. Pump off.
+
+## 2027-01-02 08:42 (morning check)
+- Saw: camera worked. Leaves upright, full and green in true colour, no yellowing or damage visible. Soil dark (camera only, not trusted). Tank clear, plenty of water. Tube over the stones into the pot, still on the stone side. Saucer under the pot, water in it cannot be judged.
+- Read: grow light on, pump plug off, schedule 08:00 to 22:00, light and pump cutoff automations on, water script last ran 2026-12-31 18:59, speaker off.
+- Freeze check: passed. Light automation ran at 08:00 today.
+- Photo: photos/basilio_2027-01-02_0843.jpg. The Chrome view was scaled this time; method noted in CARE.md. Light switched off briefly and confirmed on again, pump off.
+- Did: no watering (unattended; sessions need Tom's finger test). No light, schedule, speaker or journal changes (nothing new to tell).
+- Asked Tom for a finger test near the stems (push).
